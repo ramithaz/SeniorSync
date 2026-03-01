@@ -1155,7 +1155,8 @@ Personality: Warm, patient, encouraging, clear. Use Robert's name occasionally. 
                 headers:{
                     'Content-Type':'application/json',
                     'anthropic-version':'2023-06-01',
-                    'anthropic-dangerous-direct-browser-access':'true'
+                    'anthropic-dangerous-direct-browser-access':'true',
+                    'x-api-key':'sk-ant-YOUR-KEY-HERE'
                 },
                 body:JSON.stringify({model:'claude-sonnet-4-20250514',max_tokens:300,system:systemPrompt,messages:this.state.chatHistory.slice(-12)})
             });
